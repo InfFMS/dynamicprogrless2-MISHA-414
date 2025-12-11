@@ -19,4 +19,24 @@
 
 Ответ должен быть напечатан как одно число.
 """
+lst=[0]*8
+lst[3]=1
+for i in range(4, 8):
+    lst[i]=lst[i-1]+lst[i-2]
+    if i%2==0:
+        lst[i]+=lst[i//2]
+n=lst[7]
 
+
+lst=[0]*21
+lst[7]=1
+for i in range(8, 21):
+    if i==10:
+        lst[i]=0
+    else:
+        lst[i]=lst[i-1]+lst[i-2]
+        if i%2==0:
+            lst[i]+=lst[i//2]
+m=lst[20]
+
+print(n*m)

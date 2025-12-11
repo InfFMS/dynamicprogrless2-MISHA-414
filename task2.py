@@ -27,3 +27,19 @@
 Ответ должен быть напечатан как одно число.
 """
 
+lst=[0]*104*3
+lst[103]=1
+for i in range(102, 72, -1):
+    lst[i]=lst[i+5]+lst[i*3]
+    if i%3==0:
+        lst[i]+=lst[1+i]+lst[i+2]
+n=lst[73]
+
+lst=[0]*74*3
+lst[73]=1
+for i in range(72, 23, -1):
+    lst[i] = lst[i + 5] + lst[i * 3]
+    if i % 3 == 0:
+        lst[i] += lst[1 + i] + lst[i + 2]
+m=lst[24]
+print(n*m)
