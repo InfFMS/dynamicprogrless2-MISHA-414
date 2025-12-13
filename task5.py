@@ -14,3 +14,13 @@
 
 sequence = [10, 22, 9, 33, 21, 50, 41, 60, 80, 3, 5, 7, 2, 8, 1]
 
+line=[0]*15
+line[0]=1
+for i in range(1, 15):
+    maxi=0
+    for j in range(i):
+        if sequence[j]<sequence[i] and line[j]>maxi:
+            maxi=line[j]
+    line[i]=maxi+1
+
+print(max(line))

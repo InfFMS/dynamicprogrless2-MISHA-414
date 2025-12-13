@@ -14,3 +14,12 @@ C. Умножить на 2 (num = num * 2)
 Ответ должен быть напечатан как одно число.
 """
 
+lst=[0]*41
+lst[8]=1
+for i in range(9, 41):
+    lst[i]=lst[i-5]+lst[i-2]
+    if i%2==0 and i!=40:
+        lst[i]+=lst[i//2]
+
+n=lst[40]
+print(n)

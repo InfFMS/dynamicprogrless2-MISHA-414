@@ -21,3 +21,33 @@
 Ответ должен быть напечатан как одно число.
 """
 
+
+lst=[0]*69*3
+lst[68]=1
+for i in range(67, 3, -1):
+    if i==22 or i==7:
+        lst[i]=0
+    else:
+        lst[i]=lst[i+3]+lst[i*3]+lst[i*3+1]+lst[i*3+2]
+n=lst[4]
+
+
+lst=[0]*69*3
+lst[68]=1
+for i in range(67, 3, -1):
+    if i==22:
+        lst[i]=0
+    else:
+        lst[i]=lst[i+3]+lst[i*3]+lst[i*3+1]+lst[i*3+2]
+m=lst[4]
+
+lst=[0]*69*3
+lst[68]=1
+for i in range(67, 3, -1):
+    if i==7:
+        lst[i]=0
+    else:
+        lst[i]=lst[i+3]+lst[i*3]+lst[i*3+1]+lst[i*3+2]
+k=lst[4]
+
+print(m+k-n)

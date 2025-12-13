@@ -19,3 +19,19 @@
 Ответ должен быть напечатан как одно число.
 """
 
+
+lst=[0]*2026*4
+lst[2025]=1
+for i in range(2024, 249, -1):
+    lst[i]=lst[i+1] + lst[i*3]+lst[i*3+1]+lst[i*3+2] + lst[i*4]+lst[i*4+1]+lst[i*4+2]+lst[i*4+3]
+n=lst[250]
+
+lst=[0]*250*4
+lst[250]=1
+for i in range(249, 24, -1):
+    if i==42:
+        lst[i]=0
+    else:
+        lst[i]=lst[i+1] + lst[i*3]+lst[i*3+1]+lst[i*3+2] + lst[i*4]+lst[i*4+1]+lst[i*4+2]+lst[i*4+3]
+m=lst[25]
+print(n*m)

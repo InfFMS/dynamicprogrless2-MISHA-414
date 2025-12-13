@@ -13,6 +13,22 @@ C: Увеличить количество снежинок в 2 раза (num =
 Ответ должен быть напечатан как одно число.
 """
 
+lst=[0]*14
+lst[5]=1
+for i in range(6, 14):
+    lst[i]=lst[i-1]+lst[i-2]
+    if i%2==0:
+        lst[i]+=lst[i//2]
+n=lst[13]
 
 
+lst=[0]*26
+lst[13]=1
+for i in range(14, 26):
+    lst[i] = lst[i - 1] + lst[i - 2]
+    if i % 2 == 0:
+        lst[i] += lst[i // 2]
+m=lst[25]
+
+print(n*m)
 
