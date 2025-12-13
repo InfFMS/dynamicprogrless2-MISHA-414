@@ -22,3 +22,40 @@
 Ответ должен быть напечатан как одно число.
 """
 
+lst=[0]*25
+lst[16]=1
+for i in range(17, 25):
+    lst[i]=lst[i-1]+lst[i-2]+lst[i-8]+lst[i-4]
+n=lst[24]
+
+
+lst=[0]*49
+lst[24]=1
+for i in range(25, 49):
+    if i == 32:
+        lst[i] = 0
+    else:
+        lst[i] = lst[i - 1] + lst[i - 2] + lst[i - 8]+lst[i-4]
+m=lst[48]
+
+
+
+
+
+lst=[0]*33
+lst[16]=1
+for i in range(17, 33):
+    if i==24:
+        lst[i]=0
+    else:
+        lst[i]=lst[i-1]+lst[i-2]+lst[i-8]+lst[i-4]
+t=lst[32]
+
+
+lst=[0]*49
+lst[32]=1
+for i in range(33, 49):
+    lst[i] = lst[i - 1] + lst[i - 2] + lst[i - 8]+lst[i-4]
+k=lst[48]
+
+print(n*m + k*t)
