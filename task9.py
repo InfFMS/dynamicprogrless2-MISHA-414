@@ -11,3 +11,21 @@ B. Умножить на 4 (num = num * 4)
 Ответ должен быть напечатан как одно число.
 """
 
+lst=[0]*201
+lst[3]=1
+for i in range(4, 201):
+    lst[i]=lst[i-2]
+    if i%4==0:
+        lst[i]+=lst[i//4]
+n=lst[200]
+
+
+lst=[0]*511
+lst[200]=1
+for i in range(201, 511):
+    lst[i]=lst[i-2]
+    if i%4==0:
+        lst[i]+=lst[i//4]
+m=lst[510]
+
+print(n*m)
